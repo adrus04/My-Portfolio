@@ -1,0 +1,72 @@
+/* ===== VARIABLES ===== */
+
+:root {
+    --nav-color: #00bbcc;
+    --background-color: #e6f7f9;
+    --boutons-color: #006d7a;
+    --text-color: #000000;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin-top: 10px;
+}
+
+.header {
+    color: var(--text-color);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+    background: var(--nav-color);
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: var(--text-color);
+}
+
+.logo-dev {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo-wrapper span {
+    display: inline-block;
+    color: var(--text-color);
+    white-space: nowrap;
+}
+
+.nav {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    gap: 1.5rem;
+    font-size: 1rem;
+    background: none;
+    color: var(--text-color);
+}
+
+
+
+.footer {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+/* Mobile and Tablet : en-dessous de 1024px
+@media (max-width: 1024px) {} */
