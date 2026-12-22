@@ -21,9 +21,9 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1rem 3rem;
+    padding: 10px;
     background: var(--nav-color);
-    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 1px 6px;
     border-radius: 10px;
 }
 
@@ -53,13 +53,15 @@ body {
     display: flex;
     position: static;
     flex-direction: row;
-    gap: 1.5rem;
+    gap: 15px;
     font-size: 1rem;
     background: none;
-    color: var(--text-color);
 }
 
-
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+}
 
 .footer {
     text-align: center;
